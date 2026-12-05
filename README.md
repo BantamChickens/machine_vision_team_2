@@ -49,9 +49,8 @@ Dionysus Lively created the housing for the camera, wrote the update heading fun
 ## Running the Optical Flow Localizer
 
 1. Follow the steps linked below to ensure Ros2 (and therefore Rviz2) and relevant Neato packages are installed on your environment [computational setup](https://comprobo26.github.io/How%20to/setup_your_environment).  
-   1. NOTE: this setup assumes that you are running our localizer on Ubuntu and if you have already installed the linux OS then you may skip steps 0-2. It is also assumed that you use a Neato to run this code.  
+   NOTE: this setup assumes that you are running our localizer on Ubuntu and if you have already installed the linux OS then you may skip steps 0-2. It is also assumed that you use a Neato to run this code.  
 2. Clone the following repo into your Ros2 directory to ensure that you have the required neato packages for connecting to and running your Neato.  
-   1. NOTE: this   
 3. Clone the repo into your Ros2 /src directory that contains this READ.me and necessary Ros2 nodes.  
 4. Download the necessary python packages into the environment that you will be running the optical flow localizer in. The python specific dependencies are found in requirements.txt  
 5. Build and source all packages in your ros2 directory in the terminal.
